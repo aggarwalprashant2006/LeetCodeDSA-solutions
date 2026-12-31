@@ -8,6 +8,7 @@ class Solution {
                 break;
             }else{
                 a = 0;
+                break;
             }
         }
         if(a == 0){
